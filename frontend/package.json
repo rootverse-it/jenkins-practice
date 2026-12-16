@@ -1,0 +1,9 @@
+
+{
+  "name": "travel-booking-demo",
+  "version": "1.0.0",
+  "description": "Jenkins frontend build practice",
+  "scripts": {
+    "build": "node build.js"
+  }
+}
