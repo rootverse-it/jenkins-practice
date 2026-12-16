@@ -1,12 +1,33 @@
 
-print("Hello from GitHub!")
+pipeline {
+    agent any
 
-print("Welcome to Jenkins CI/CD Learning")
+    stages {
+        stage('Welcome') {
+            steps {
+                echo 'Hello Pankaj!'
+                echo 'Welcome to Jenkins CI/CD'
+            }
+        }
 
-name = "Pankaj"
-project = "Jenkins Practice"
+        stage('GitHub Checkout') {
+            steps {
+                echo 'GitHub repository connected!'
+            }
+        }
 
-print("Developer:", name)
-print("Project:", project)
+        stage('System Information') {
+            steps {
+                sh 'whoami'
+                sh 'hostname'
+                sh 'date'
+            }
+        }
 
-print("GitHub to Jenkins connection successful!")
+        stage('Complete') {
+            steps {
+                echo 'Pipeline completed successfully!'
+            }
+        }
+    }
+}
