@@ -18,9 +18,9 @@ pipeline {
 
         stage('System Information') {
             steps {
-                sh 'whoami'
-                sh 'hostname'
-                sh 'date'
+                bat 'whoami'
+                bat 'hostname'
+                bat 'date /t' 
             }
         }
 
